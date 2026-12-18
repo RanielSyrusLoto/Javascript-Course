@@ -1,0 +1,17 @@
+* and / have same priority, which goes first gets calculated first.
+
++ and - have same priority.
+
+we can use (brackets) to control which calc goes first.
+
+order of operations : (...)
+                        * /
+                        + -
+
+2 3 4 = Integer
+2.2 3.3 + floats 
+
+calculations with floats are sometimes inaccurate
+claculate in cents then convert back to dollars in the end when dealing with money
+use > (2095 + 799) / 100
+not > 20.95 + 7.99  floats
