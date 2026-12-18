@@ -1,3 +1,5 @@
+MATH
+
 * and / have same priority, which goes first gets calculated first.
 
 + and - have same priority.
@@ -15,3 +17,59 @@ calculations with floats are sometimes inaccurate
 claculate in cents then convert back to dollars in the end when dealing with money
 use > (2095 + 799) / 100
 not > 20.95 + 7.99  floats
+
+How to round up : 
+    Math.round((2095 + 799) * 0.1) / 100
+
+console.log(Math.round(0.9));
+// Expected output: 1
+
+console.log(Math.round(5.95), Math.round(5.5), Math.round(5.05));
+// Expected output: 6 6 5
+
+console.log(Math.round(-5.05), Math.round(-5.5), Math.round(-5.95));
+// Expected output: -5 -5 -6
+
+
+
+
+STRINGS
+
+string = text      'hello' + ' world' >> 'hello world'
+
+typeof 2
+>'number'
+typeof 'hello'
+>'string'
+
+type coercion (automatic tyoe conversion)
+'hello' + 3
+>'hello3'
+
+strings also follow order of operations
+
+'$' + (2095 + 799) / 100
+>'$28.94'
+
+'items (' + (1 + 1) + '):    $' + (2095 + 799) / 100
+>'items (2):    $28.94'
+
+to make popup
+alert('items (' + (1 + 1) + '):    $' + (2095 + 799) / 100);
+
+
+ways to type strings  >  '...' or "..." or `...`
+`...` are called template strings has special feature, 
+    >interpolation = inserts value directly into the string
+
+use '...' on default, easy to read and type
+use "..." when theres single quote in a string ex.: 'I'm learning' > wont work because of I'm > use "..." instead
+or use escape characters: \' or \"  ex.: 'I\'m learning' now works
+\n = new line
+
+
+
+Interpolation: (reccomended)                          vs         concetenation
+
+`Items (${1 + 1}):   $${(2095 + 799) / 100}`                    'items (' + (1 + 1) + '):   $' + (2095 + 799) / 100
+>'Items (2):   $28.94'                                          >'items (2):   $28.94'
