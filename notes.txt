@@ -69,7 +69,22 @@ or use escape characters: \' or \"  ex.: 'I\'m learning' now works
 
 
 
-Interpolation: (reccomended)                          vs         concetenation
+Interpolation: (reccomended)   is cleaner            vs         concetenation
 
 `Items (${1 + 1}):   $${(2095 + 799) / 100}`                    'items (' + (1 + 1) + '):   $' + (2095 + 799) / 100
 >'Items (2):   $28.94'                                          >'items (2):   $28.94'
+
+
+`Total cost: $${5 + 3}`                                         'Total cost: $' + (5 + 3)
+>'Total cost: $8'                                               >'Total cost: $8'
+
+
+`Total cost: $${(599 + 295) / 100}`                             'Total cost: $' + (599 + 295) / 100
+>'Total cost: $8.94'                                            >'Total cost: $8.94'
+
+
+`...` another special feature : multi-line Strings
+`some
+text`
+>'some\ntext'
+
