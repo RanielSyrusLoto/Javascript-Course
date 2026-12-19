@@ -1,2 +1,27 @@
-<button>hello</button>
-<p>paragraph of text</p>
+<style>
+    /* button is css selector*/
+    button {
+        /* CSS styles */
+        background-color: blue;
+        /* bg-color & color, etc. are 
+        CSS properties. 
+        Red & White are CSS values */
+        color: white;
+        border: none;
+    }
+
+    .red-button {
+        background-color: red;
+        color: white;
+        border: none;
+    }
+</style>
+
+<!-- title are Attribute name and "tooltip" are Attribute values -->
+<button title="tooltip" class="red-button">
+    hello
+</button>
+
+<p>
+    paragraph of <button>hello</button>text
+</p>
