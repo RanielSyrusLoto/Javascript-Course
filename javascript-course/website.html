@@ -1,27 +1,108 @@
-<style>
-    /* button is css selector*/
+<!-- HTML CSS REVIEW -->
+<!-- HTML stucture -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Buttons</title>
+  <style>
+    /* 
+      button is css selector
+    */
     button {
-        /* CSS styles */
-        background-color: blue;
-        /* bg-color & color, etc. are 
-        CSS properties. 
-        Red & White are CSS values */
-        color: white;
-        border: none;
+    /* 
+      CSS styles 
+    */
+    background-color: blue;
+    /* 
+      bg-color & color, etc. are 
+      CSS properties. 
+      Red & White are CSS values 
+    */
+    color: white;
+    border: none;
     }
 
     .red-button {
-        background-color: red;
-        color: white;
-        border: none;
+    background-color: red;
+    color: white;
+    border: none;
     }
-</style>
 
-<!-- title are Attribute name and "tooltip" are Attribute values -->
-<button title="tooltip" class="red-button">
+    .add-to-cart {
+      background-color: yellow;
+      color: black;
+      border: 2px solid black;
+    }
+
+    .buy-now {
+      background-color: orange;
+      color: black;
+      border: 2px solid black;;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 
+    title are Attribute name and "tooltip" are Attribute values 
+  -->
+  <button title="Good job!" class="red-button"
+  onclick="
+    alert('Good job!');
+  ">
     hello
-</button>
+  </button>
 
-<p>
+  <p>
     paragraph of <button>hello</button>text
-</p>
+  </p>
+
+  <button>
+    click
+  </button>
+
+  <button>
+    Syrus
+  </button>
+
+  <button>
+    rice
+  </button>
+
+  <p>
+    Hello, World!
+  </p>
+
+  <p>
+    Today, I went to church.
+  </p>
+
+  <button class="add-to-cart">
+    Add to cart
+  </button>
+
+  <button class="buy-now">
+    Buy now
+  </button>
+
+
+  <script>
+    // this is a comment
+    // this code create a popup
+    alert('Welcome!');
+
+    /*
+      multi
+      line
+      comment
+    */
+
+    // console.log to show results in console.
+    console.log(2 + 2);
+    console.log('some' + 'text');
+  </script>
+</body>
+
+</html>
