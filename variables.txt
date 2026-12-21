@@ -1,0 +1,4 @@
+Variable = a container
+we can save a value and use it later.
+
+We can use a variable wherever we use a value.
