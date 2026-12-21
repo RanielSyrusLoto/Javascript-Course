@@ -1,4 +1,78 @@
 Variable = a container
 we can save a value and use it later.
 
+
 We can use a variable wherever we use a value.
+
+
+Variable name restrictions:
+1. Cant use soecial words
+  example: let
+  but let2, let3, ... is fine
+
+2. Cant start with a number
+
+3. Cant use special characters except: $_
+
+; = end of an instruction, similat to a . in English.
+
+semicolon insertion: insert previous semicolon automatically, not suggested.
+
+
+Syntax rules for re-assigning a value:
+dont use let as it creates new variable.
+cant create 2 variables with 2 name.
+just retype variable name to reaasign.
+
+SHORTCUT FOR REASIGNING VARIABLES
+  cartQuantity = cartQuantity + 1;
+  cartQuantity += 1;
+  cartQuanty ++;
+
+  all works the same.
+
+  for other operators:
+  +=      variable = variable + 2
+  -=      variable = variable - 2
+  *=      variable = variable * 2
+  /+      variable = variable / 2
+  ++      variable = variable + 1
+  --      variable = variable - 1
+
+
+
+Naming Convention
+
+camelCase
+>cartQuantity
+    ^
+capitalize every word except the first word
+
+camelCase is the standard for Javascript
+
+PascalCase
+>cartQuantity
+-same as camelCase
+-except we capitalize first word
+
+kebab-camel
+>cart-quantity
+- doesnt work in JS, - is already a minus
+- use in HTML and CSS
+
+snake_case
+>cart_quantity
+- used in other languages
+
+3 ways to create a variable
+>let variable1 = 1
+
+>const variable2 = 2
+const = cant change its value later
+why use: safer and easier to understand.
+
+BEST PRACTICE: use const by default (only use let when we need to change the variable)
+
+>var variable3 = 3
+-original way to create way variable in JS
+-we dont use var in new JS code
