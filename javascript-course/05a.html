@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+
+    <title>
+      05a - JS practice
+    </title>
+
+    <style>
+
+    </style>
+
+  </head>
+
+  <body>
+
+    <button onclick="alert(`Cost of food: $${totalCost}`)">
+      Cost
+    </button>
+
+    <script>
+      const name = 'Syrus';
+      let coffee = 5;
+      let bagels = 3;
+      let soup = 9;
+      let tax = ((bagels * 2) + coffee + soup) * 0.1;
+      let noTax = (bagels * 2) + coffee + soup;
+      let totalCost = (bagels * 2) + coffee + soup + tax;
+      
+
+      console.log(`My name is: ${name}`);
+      console.log(`Cost of food: $${noTax}`);
+      console.log(`Cost of food with tax: $${totalCost}`);
+      console.log(`Tax (10%): $${tax}`);
+
+    </script>
+
+  </body>
+
+</html>
