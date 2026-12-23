@@ -63,8 +63,19 @@
     Reset Cart
   </button>
 
+  <button onclick="
+    cartQuantity -= 2;
+    console.log(`Cart Quantity: ${cartQuantity}`);
+  ">
+    -2
+  </button>
 
-
+  <button onclick="
+    cartQuantity = cartQuantity - 3;
+    console.log(`Cart Quantity: ${cartQuantity}`);
+  ">
+    -3
+  </button>
 
   <script>
     let cartQuantity = 0;
