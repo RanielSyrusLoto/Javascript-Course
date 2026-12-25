@@ -1,1 +1,23 @@
 Only two value = TRUE of FALSE
+
+Comparison Operators:
+>    greater than
+<    less than
+>=   greater than or equal to
+<=   less tha or equal to
+===, ==  equal to 
+!==, !=  not equal to 
+
+console.log(5 == '5.00');
+>true
+^
+== and != converts both value to same type
+
+Should use ===/!== because one is a value one is a string.
+
+
+Order of Operations
+1. (...)
+2. * /
+3. + -
+4. Comparison operators
