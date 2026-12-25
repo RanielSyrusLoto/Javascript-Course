@@ -1,0 +1,1 @@
+Only two value = TRUE of FALSE
