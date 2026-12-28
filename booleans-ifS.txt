@@ -1,3 +1,5 @@
+-----  BOOLEANS  -----
+
 Only two value = TRUE of FALSE
 
 Comparison Operators:
@@ -21,3 +23,11 @@ Order of Operations
 2. * /
 3. + -
 4. Comparison operators
+
+
+
+-----  IF-STATEMENTS  -----
+
+-let us write multiple groups of code
+-and then decide which code to run
+
