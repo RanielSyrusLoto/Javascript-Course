@@ -10,18 +10,34 @@
     Rock Paper Scissors
   </P>
 
-  <button>
-    rock
+  <button onclick="
+  const randomNumber = Math.random();
+
+  if (randomNumber >= 0 && randomNumber < 1 / 3) {
+    const computerMove = 'rock';
+  } else if (randomNumber >= 1 / 3 && randomNumber < 2 / 3) {
+    const computerMove = 'paper';
+  } else if (randomNumber >= 2 / 3 && randomNumber < 1) {
+    const computerNumber = 'scissors';
+  }
+
+  console.log(computerMove);
+  ">
+    Rock
   </button>
 
-  <button>
-    paper
+  <button onclick="
+
+  ">
+    Paper
   </button>
 
-  <button>
-    scissors
+  <button onclick="
+
+  ">
+    Scissors
   </button>
-  
+
   <script>
     
   </script>
