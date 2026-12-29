@@ -31,3 +31,36 @@ Order of Operations
 -let us write multiple groups of code
 -and then decide which code to run
 
+
+
+Truthy value - behaves like true
+Falsy value - behaves like FALSE:
+>false   0   ''   NaN   undefined   null
+>not on the list are truthy values
+
+
+ex.:
+  const cartQuantity = 5;
+
+  if (cartQuantity) {
+    console.log('cart has products');
+  }
+
+cartQuantity = 5                      = 0
+cartQuantity > 0      => true         >= false
+cartQuantity          => truthy       => falsy
+
+Also works with logical operators
+
+  let variable1;
+  console.log(variable1);
+
+undefied cant be used with const, only let
+has to type > const variable1 = undefied; Directly
+
+
+
+Shortcuts for If-STATEMENTS
+-Ternary Operator ?:
+-Guard Operator &&
+-Default Operator ||
